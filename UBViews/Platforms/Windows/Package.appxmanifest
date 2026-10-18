@@ -7,7 +7,7 @@
   IgnorableNamespaces="uap rescap">
 
   <Identity Name="AgondonterMedia.UBViews" 
-            Publisher="CN=AgondonterMedia.UBViews" 
+            Publisher="CN=AgondonterMedia" 
             Version="8.1.5.0" />
 
   <Properties>

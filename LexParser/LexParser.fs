@@ -8,7 +8,6 @@ open UBViews.Query.Ast
 open FSharp.Text.Lexing
 open Evaluators
 
-
 module LexParser =
 
     let parseQueryString queryString : Query list = 

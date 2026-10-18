@@ -65,6 +65,7 @@ namespace UBViews
                 _appDir = FileSystem.Current.AppDataDirectory;
                 _audioDir = Path.Combine(_appDir, "AudioMarkers");
                 _audioDirExists = Directory.Exists(_audioDir);
+
                 if (!_audioDirExists)
                 {
                     // Create AudioMarkers folder

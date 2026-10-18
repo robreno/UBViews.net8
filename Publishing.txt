@@ -11,3 +11,5 @@ See: https://learn.microsoft.com/en-us/dotnet/maui/windows/deployment/publish-cl
     <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.17763" MaxVersionTested="10.0.19041.0" />
     <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.17763" MaxVersionTested="11.0.22621.0" />
   </Dependencies>
+
+  https://learn.microsoft.com/en-us/dotnet/maui/windows/deployment/publish-visual-studio-folder?view=net-maui-10.0
