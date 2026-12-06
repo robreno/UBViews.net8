@@ -24,7 +24,7 @@
                            Style="{StaticResource RegularParagraph}">
                         <Label.FormattedText>
                             <FormattedString>
-                                <Span Text="UBViews is developed by Agondonter Media (Robert Reno) and is"
+                                <Span Text="UBViews (.NET 9.0) is developed by Agondonter Media (Robert Reno) and is"
                                       Style="{StaticResource RegularSpan}" />
                                 <Span Style="{StaticResource RegularSpaceSpan}" />
                                 <Span Text="developed using Microsoft's .NET Maui cross platform framework."
