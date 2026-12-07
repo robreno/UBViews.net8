@@ -69,7 +69,7 @@ module Models =
           Lexeme: string
           Stemmed: string }
 
-      type ContactObject =
+    type ContactObject =
         { Id: int
           AutoSendEmail: bool
           FirstName: string
